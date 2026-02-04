@@ -1,0 +1,45 @@
+.code-editor-container {
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+  overflow: hidden;
+}
+
+.code-editor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--bg-darker);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.code-editor-lang {
+  font-family: monospace;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: var(--primary);
+  padding: 2px 8px;
+  background: rgba(255, 107, 157, 0.2);
+  border-radius: var(--border-radius-sm);
+}
+
+.code-editor-hint {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.code-editor-wrapper {
+  background: #1e1e1e;
+}
+
+.code-editor-footer {
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--bg-darker);
+  border-top: 1px solid var(--border-color);
+}
+
+.code-editor-warning {
+  font-size: 0.75rem;
+  color: var(--warning);
+  margin: 0;
+}

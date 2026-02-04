@@ -1,0 +1,114 @@
+.profile-header {
+  text-align: center;
+  margin-bottom: var(--spacing-lg);
+}
+
+.profile-header-bg {
+  height: 150px;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  border-radius: var(--border-radius-lg) var(--border-radius-lg) 0 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 0;
+  margin-bottom: 60px;
+}
+
+.profile-avatar-container {
+  transform: translateY(50%);
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid var(--bg-card);
+  object-fit: cover;
+  box-shadow: var(--shadow-lg);
+}
+
+.profile-avatar.avatar-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.profile-header-info {
+  padding: var(--spacing-lg);
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg);
+}
+
+.profile-names {
+  margin-bottom: var(--spacing-md);
+}
+
+.profile-display-name {
+  font-size: 2rem;
+  font-family: var(--font-display);
+  margin-bottom: var(--spacing-xs);
+}
+
+.profile-username {
+  color: var(--text-muted);
+  font-size: 1rem;
+}
+
+.profile-bio {
+  max-width: 600px;
+  margin: 0 auto var(--spacing-lg);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-lg);
+}
+
+.profile-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-value {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.profile-actions {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+  .profile-header-bg {
+    height: 100px;
+  }
+
+  .profile-avatar {
+    width: 100px;
+    height: 100px;
+  }
+
+  .profile-display-name {
+    font-size: 1.5rem;
+  }
+
+  .profile-stats {
+    gap: var(--spacing-lg);
+  }
+}
